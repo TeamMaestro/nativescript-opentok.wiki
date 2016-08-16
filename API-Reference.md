@@ -10,4 +10,4 @@ Wraps the logic tied to the native [OTSubscriber](https://tokbox.com/developer/s
 | setVideoActive(state) | Sets the subscribe to video for the subscriber. |
 | toggleAudio | Toggles to the subscribe to audio for the subscriber. |
 | setAudioActive(state) | Sets the subscribe to audio for the subscriber. |
-| subscriberEvents | Returns the read-only access to the observable OTSubscriberKitDelegate event callbacks. | 
+| subscriberEvents | Returns the read-only access to the observable [OTSubscriberKitDelegate](https://tokbox.com/developer/sdks/ios/reference/Protocols/OTSubscriberKitDelegate.html) event callbacks. | 
