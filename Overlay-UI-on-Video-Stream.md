@@ -18,8 +18,8 @@ Next you will need to construct the video stream elements for the publisher and 
 
 ```
 <GridLayout>
-    <OT:TNSOTPublisher id="publisher" sessionId="{{ sessionId }}" api="{{ api }}" token="{{ publisherToken }}"></OT:TNSOTPublisher>
-    <StackLayout id="subscriber" verticalAlignment="top" horizontalAlignment="right" margin="10" width="100" height="100"></StackLayout>
+    <StackLayout id="subscriber" width="100%" height="100%"></StackLayout>
+    <OT:TNSOTPublisher id="publisher" sessionId="{{ sessionId }}" api="{{ api }}" token="{{ publisherToken }}" verticalAlignment="top" horizontalAlignment="right" margin="10" width="100" height="100"></OT:TNSOTPublisher>
 </GridLayout>
 ```
 
@@ -31,12 +31,12 @@ There's nothing too special about this structure. By not using the `row` propert
 Now we will define our overlaying UI. You can use any layout structure that you wish. I personally used a `StackLayout` to arrange the buttons together in a consistent way.
 
 ```
-<StackLayout backgroundColor="white" height="50">
-    <StackLayout orientation="horizontal">
+<StackLayout verticalAlignment="bottom" marginBottom="50">
+    <StackLayout>
         <Button text="Switch Camera" tap="{{ switchCamera }}" />
         <Button text="Toggle Camera" tap="{{ toggleVideo }}" />
         <Button text="Toggle Mute" tap="{{ toggleMute }}" />
-     </StackLayout>
+    </StackLayout>
 </StackLayout>
 ```
 
