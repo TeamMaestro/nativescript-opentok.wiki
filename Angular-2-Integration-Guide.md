@@ -31,3 +31,7 @@ Next you will need to use the publisher and subscriber elements inside of your c
 
 **Note**: It is very important that you have the elements assigned with `id=subscriber` and `id=publisher` for the plugin to work correctly at this time.
 
+---
+## Having issues or questions?
+Move over to the [issues](https://github.com/sean-perkins/nativescript-opentok/issues) section to open up a question request. Thank you for using NativeScript OpenTok plugin. 
+
