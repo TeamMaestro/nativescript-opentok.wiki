@@ -9,7 +9,7 @@ You will need to define a layout that fills the device container space (if you w
 Example:
 ```
 <GridLayout rows="*,auto,auto">
-<!-- Content will go here -->
+    <!-- Content will go here -->
 </GridLayout>
 ```
 
