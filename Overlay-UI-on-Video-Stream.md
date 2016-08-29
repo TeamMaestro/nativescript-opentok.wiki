@@ -1,4 +1,3 @@
-# Overlay UI on Video Stream
 Often times, a project may require to overlay video/audio controls and camera controls on-top of a video stream. You can see examples of this, inside of FaceTime, Google Hangouts and other popular WebRTC-like applications. 
 
 ## How it works
