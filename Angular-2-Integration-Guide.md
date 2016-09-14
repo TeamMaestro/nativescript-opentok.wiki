@@ -41,17 +41,13 @@ Now in your component, you will need to connect to the session and set-up the pu
 
     constructor() {
         this.session = TNSOTSession.initWithApiKeySessionId(this._apiKey, this._sessionId);
-        this.session.connect(this._token);
     }
 
     ngOnInit() {
+        this.session.subscriber = this.subscriber.nativeElement;
+        this.session.connect(this._token);
         let publisher:TNSOTPublisher = this.publisher.nativeElement;
         publisher.publish(this.session);
-
-        let subscriber:TNSOTSubscriber = this.subscriber.nativeElement;
-        this.session.events.on('streamCreated', () => {
-            subscriber.subscribe(this.session);
-        });
     }
 ```
 
